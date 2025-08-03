@@ -1,18 +1,18 @@
-# Aave Liquidity Pool Tutorial
+# Aave Liquidity Pool Sample
 
 Learn how to supply tokens to the Aave liquidity pool and earn interest in the form of passive income on your investment. We explore how to add and remove liquidity from both the UI and smart contract code. Topics covered include Aave liquidity market protocol, DeFi liquidity pools, aTokens (equity tokens), and more.
 
-LINK address (Goerli):
-0x07C725d58437504CA5f814AE406e70E21C5e8e9e
+LINK address (sepolia):
+0xf8Fb3713D459D7C1018BD0A49D19b4C44290EBE5
 
-aLINK address (Goerli):
-0x6A639d29454287B3cBB632Aa9f93bfB89E3fd18f
+aLINK address (sepolia):
+0x3FfAf50D4F4E96eB78f2407c090b72e86eCaed24
 
-Deployed contract (Goerli):
-0x903dB4fDBfDd12E2e61b20F5f0eb65b8925D0195
+Deployed contract (sepolia):
+0x4f6FAcb08b0119C0b5Bd6b5403c60750afa9127e
 
-Deploy smart contract (Goerli):
-npx hardhat run --network goerli scripts/deployMarketInteractions.js
+Deploy smart contract (sepolia):
+npx hardhat run --network sepolia scripts/deployMarketInteractions.js
 
 Remix imports:
 import {IPool} from "https://github.com/aave/aave-v3-core/blob/master/contracts/interfaces/IPool.sol";
