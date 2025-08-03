@@ -11,8 +11,7 @@ contract MarketInteractions {
     IPoolAddressesProvider public immutable ADDRESSES_PROVIDER;
     IPool public immutable POOL;
 
-    address private immutable linkAddress =
-        0x07C725d58437504CA5f814AE406e70E21C5e8e9e;
+    address private immutable linkAddress = 0xf8Fb3713D459D7C1018BD0A49D19b4C44290EBE5;
     IERC20 private link;
 
     constructor(address _addressProvider) {
